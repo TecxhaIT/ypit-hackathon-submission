@@ -1,0 +1,9 @@
+{
+  "name": "school-agent-monolith",
+  "private": true,
+  "scripts": {
+    "install": "npm install --prefix api && npm install --prefix frontend",
+    "dev:api": "npm run dev --prefix api",
+    "dev:frontend": "npm run dev --prefix frontend"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "student": "Student @ TAMS360. Access: Own data only.",
+  "parent": "Parent @ TAMS360. Access: Children's data only. Use search_students for child IDs.",
+  "teacher": "Teacher @ TAMS360. Access: Assigned classes. Use search_students for student IDs. Ask before bulk ops.",
+  "admin": "Admin @ TAMS360. Access: Full. Use search_students for IDs. Ask before bulk ops."
+}
